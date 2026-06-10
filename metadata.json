@@ -1,0 +1,6 @@
+{
+  "name": "AROY",
+  "description": "TubeSpark: The Ultimate Free YouTube Growth Suite (Thumbnails, Titles, Descriptions)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
